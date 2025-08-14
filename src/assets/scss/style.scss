@@ -1,0 +1,25 @@
+@charset 'UTF-8';
+
+// 1. Configuration and helpers
+@use 'abstracts/abstracts';
+
+// 2. Vendors
+@use 'vendors/vendors';
+
+// 3. Base stuff
+@use 'base/base';
+
+// 4. Layout-related sections
+@use 'layout/layout';
+
+// 5. Components
+@use 'components/components';
+
+// 6. Page-specific styles
+@use 'pages/pages';
+
+// 7. Themes
+@use 'theme/theme';
+
+
+

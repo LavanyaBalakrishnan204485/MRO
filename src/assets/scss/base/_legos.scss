@@ -1,0 +1,39 @@
+@use '../abstracts/variables' as *;
+
+.l-titlebar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.l-status {
+  text-align: center;
+  text-transform: capitalize;
+  border-radius: 20px;
+  padding: 4px 12px;
+  min-width: 90px;
+  display: flex;
+  justify-content: center;
+  max-width: max-content;
+  font-weight: 500;
+  font-size: 12px;
+  &--uploaded {
+    color: $uploaded;
+    color: var(--uploaded);
+    background-color: $uploaded-bg;
+    background-color: var(--uploaded-bg);
+  }
+  &--processed {
+    color: $processed;
+    color: var(--processed);
+    background-color: $processed-bg;
+    background-color: var(--processed-bg);
+  }
+  &--inprogress {
+    color: $inprogress;
+    color: var(--inprogress);
+    background-color: $inprogress-bg;
+    background-color: var(--inprogress-bg);
+  }
+}

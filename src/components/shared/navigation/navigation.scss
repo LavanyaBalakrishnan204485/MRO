@@ -1,0 +1,57 @@
+@use '../../../assets/scss/abstracts/variables' as *;
+.navigation {
+  background-color: $primary;
+  width: 250px;
+  left: 0;
+  z-index: 12;
+  min-height: 100vh;
+  .p-panelmenu-panel {
+    position: relative;
+    .p-submenu-icon {
+      position: absolute;
+      right: 5px;
+      width: 12px;
+    }
+  }
+  .p-panelmenu .p-panelmenu-header .p-panelmenu-header-content {
+    border: 0;
+    background: transparent;
+    .p-panelmenu-header-link {
+      font-weight: normal;
+      color: $white;
+        padding: 12px 20px;
+      .pi {
+        font-size: 16px;
+      }
+      .p-menuitem-text {
+        line-height: 0;
+        font-size: 15px;
+      }
+      .p-menuitem-icon {
+        margin-right: 12px;
+      }
+    }
+  }
+  .p-panelmenu {
+    margin-top: 20px;
+    .p-panelmenu-content {
+      background: $primary;
+      color: $white;
+      border: 0;
+      .p-menuitem>.p-menuitem-content .p-menuitem-link {
+        .p-menuitem-text, .p-menuitem-icon {
+          color: $white;
+        }
+      }
+    }
+  }
+  .p-panelmenu-root-list {
+    margin-left: 42px;
+  }
+  .p-panelmenu .p-panelmenu-content .p-menuitem:not(.p-highlight):not(.p-disabled)>.p-menuitem-content:hover {
+    background: transparent;
+  }
+  .p-panelmenu .p-panelmenu-content .p-menuitem:not(.p-highlight):not(.p-disabled).p-focus>.p-menuitem-content {
+    background: transparent;
+  }
+}

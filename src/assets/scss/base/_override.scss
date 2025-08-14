@@ -1,0 +1,32 @@
+ @use '../abstracts/variables' as *;
+
+ .p-component {
+   font-family: $font-family;
+ }
+
+.p-datatable {
+  .p-datatable-thead {
+    > tr > th {
+      font-weight: 500;
+      color: $titlecolor;
+      color: var(--titlecolor);
+      padding: 12px;
+    }
+  }
+  .p-datatable-tbody > tr > td {
+    padding: 10px 12px;
+    color: $textcolor;
+    color: var(--textcolor);
+  }
+}
+
+// need to change 
+.upload {
+  &-list {
+    background-color: white;
+    border-radius: 6px;
+    &__search {
+      padding: 15px;
+    }
+  }
+}

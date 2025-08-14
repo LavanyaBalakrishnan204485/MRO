@@ -1,0 +1,12 @@
+// -----------------------------------------------------------------------------
+// This file contains all application-wide Sass functions.
+// -----------------------------------------------------------------------------
+
+@use "sass:math";
+// Convert pixels to em
+
+// Convert pixels to rem
+@function rem($size, $base: $em-base) {
+  $remSize: math.div($size, $em-base);
+  @return #{$remSize}rem;
+}

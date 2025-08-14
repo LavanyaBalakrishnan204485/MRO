@@ -1,0 +1,51 @@
+@use '../abstracts/variables' as *;
+
+ // button
+ .p-button {
+   background: $primary;
+   border: solid 1px $primary;
+   .p-button-label {
+     font-weight: 400;
+   }
+   &.p-button-link {
+     background: transparent;
+     color: $primary;
+     padding: 0;
+     border: 0;
+     &:hover {
+       color: $secondary;
+     }
+   }
+   &.p-button-outlined {
+     border-color: $primary;
+     background: transparent;
+     color: $primary;
+     &:hover {
+       background: $primary;
+       color: $white;
+     }
+   }
+   &.p-button-icon-only {
+    background: transparent;
+    border: 0;
+    &:focus {
+      box-shadow: none;
+    }
+  }
+ }
+
+ 
+.l-btn-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+  .l-btn {
+    width: 100%;
+    // @include media-breakpoint-up(md) {
+    //   width: max-content;
+    // }
+  }
+}
